@@ -41,6 +41,7 @@ minimumReleaseAgeExclude:
   - '@oxlint/binding-win32-arm64-msvc@1.85.0'
   - '@oxlint/binding-win32-ia32-msvc@1.85.0'
   - '@oxlint/binding-win32-x64-msvc@1.85.0'
-  - '@sanity/pkg-utils@13.0.2'
+  - '@sanity/pkg-utils@14.3.5'
+  - '@sanity/tsdown-config@0.35.5'
   - oxfmt@0.70.0
   - oxlint@1.85.0
